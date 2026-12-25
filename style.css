@@ -1,0 +1,124 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  max-width: 56rem;
+  margin: 0 auto;
+  padding: clamp(3.5rem, 8vw, 6.5rem) clamp(1.4rem, 5vw, 3rem) 2.5rem;
+  color: #515158;
+  font: 1rem/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+h1, h2, p, ul {
+  margin: 0;
+}
+
+h1, h2 {
+  color: #101012;
+  line-height: 1.15;
+}
+
+header {
+  text-align: center;
+  margin-bottom: clamp(2.75rem, 5vw, 4rem);
+}
+
+h1 {
+  font-size: clamp(2.5rem, 6vw, 3.75rem);
+  letter-spacing: -0.035em;
+  font-weight: 700;
+}
+
+.affiliation {
+  margin-top: 0.5rem;
+  color: #35353b;
+  font-size: 1.25rem;
+  letter-spacing: -0.015em;
+}
+
+a {
+  color: #202026;
+  font-weight: 500;
+  text-underline-offset: 0.18em;
+  text-decoration-color: #9b9ba2;
+}
+
+a:hover, a:focus-visible {
+  color: #683888;
+  text-decoration-color: currentColor;
+}
+
+nav {
+  margin-top: 1.4rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0 1.5rem;
+}
+
+nav a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 44px;
+  color: #62626a;
+  font-size: 0.95rem;
+  text-decoration: none;
+}
+
+nav svg {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+section + section {
+  margin-top: 3rem;
+}
+
+h2 {
+  margin-bottom: 1rem;
+  font-size: 1.4rem;
+  letter-spacing: -0.03em;
+}
+
+.news {
+  list-style: none;
+  padding: 0;
+}
+
+.news li {
+  display: grid;
+  grid-template-columns: 6rem 1fr;
+  align-items: baseline;
+}
+
+.news li + li {
+  margin-top: 0.75rem;
+}
+
+time, footer {
+  color: #707078;
+  font-size: 0.875rem;
+}
+
+time {
+  font-variant-numeric: tabular-nums;
+}
+
+footer {
+  border-top: 1px solid #e8e8eb;
+  margin-top: 4.5rem;
+  padding-top: 1.25rem;
+}
+
+@media (max-width: 32rem) {
+  .news li {
+    grid-template-columns: 1fr;
+    gap: 0.125rem;
+  }
+
+  .news li + li {
+    margin-top: 1.25rem;
+  }
+}
